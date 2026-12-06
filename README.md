@@ -1,9 +1,6 @@
 # Geometry-First Amodal Matcher
 
-**CIE6004 Project 1** — Two-view amodal detection, cross-view association, and deduplicated object counting with an amodal YOLOv8s detector and orthographic triangulation.
-
 > Geometry First: Two-View Amodal Detection, Association, and Counting with an Amodal Detector and Orthographic Triangulation  
-> Wilson Chandra (124010005)
 
 ## Overview
 
