@@ -1,0 +1,37 @@
+# Provided data and derived datasets (large, never edited)
+release/train/
+release/val/
+release/test/
+yolo_dataset/
+
+# Model weights and training runs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+runs/
+
+# Large generated artifacts
+outputs/**/visualizations/
+outputs/features/
+*.npz
+*.npy
+*.jpg
+*.png
+*.zip
+
+# Python / tooling
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Report template has its own git repo
+release/cvpr_latex_template/
+
+# macOS metadata
+._*
+
+# v2 per-run predictions are reproducible from config.json; keep only configs/metrics
+outputs/v2/runs/*/*_predictions.json
+outputs/v2/cache/

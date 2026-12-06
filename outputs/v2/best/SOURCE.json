@@ -1,0 +1,26 @@
+{
+ "run_dir": "outputs/v2/runs/p1_best_v1_center_bottom",
+ "val_assoc_f1": 0.954683801149814,
+ "config": {
+  "command": "python src/match_v2.py --split val --preset v1 --anchors center bottom --name p1_best_v1_center_bottom --notes 'Phase 1 best: v1 matcher + center&bottom anchors' --with-test",
+  "conf": 0.5,
+  "max_cost": 250.0,
+  "one_sided_conf": 0.7,
+  "anchors": [
+   "center",
+   "bottom"
+  ],
+  "tri_weight": 10.0,
+  "z_weight": 0.0,
+  "lambda_hist": 18.0,
+  "lambda_dino": 0.0,
+  "dino_key": "box",
+  "lambda_shape": 4.0,
+  "lambda_graph": 0.1,
+  "graph": true,
+  "scorer": "none",
+  "scorer_path": "",
+  "prob_floor": 0.0001,
+  "extra": {}
+ }
+}

@@ -1,0 +1,2854 @@
+{
+ "evaluation_protocol": "course-dualview-3.0",
+ "iou_threshold": 0.5,
+ "detection": {
+  "tp": 5868,
+  "fp": 25,
+  "fn": 152,
+  "precision": 0.9957576786017309,
+  "recall": 0.9747508305647841,
+  "f1": 0.9851422815411736,
+  "per_view": {
+   "a": {
+    "tp": 2939,
+    "fp": 9,
+    "fn": 71,
+    "precision": 0.9969470827679783,
+    "recall": 0.9764119601328903,
+    "f1": 0.9865726753944276
+   },
+   "b": {
+    "tp": 2929,
+    "fp": 16,
+    "fn": 81,
+    "precision": 0.9945670628183362,
+    "recall": 0.9730897009966777,
+    "f1": 0.983711167086482
+   }
+  }
+ },
+ "association": {
+  "tp": 2790,
+  "fp": 113,
+  "fn": 220,
+  "precision": 0.9610747502583534,
+  "recall": 0.9269102990033222,
+  "f1": 0.943683409436834,
+  "given_detection": {
+   "definition": "precision: two-sided records whose boxes both matched some GT and point to the same object; recall: GT objects whose two boxes were both detected and were linked correctly",
+   "tp": 2790,
+   "fp": 91,
+   "fn": 97,
+   "precision": 0.9684137452273516,
+   "recall": 0.966401108417042,
+   "f1": 0.9674063800277393
+  }
+ },
+ "counting": {
+  "mae": 0.2,
+  "rmse": 0.458257569495584,
+  "exact_count_accuracy": 0.805
+ },
+ "per_pair": [
+  {
+   "pair_id": "scene_001000",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 12,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9230769230769231,
+    "recall": 0.8571428571428571,
+    "f1": 0.8888888888888888
+   }
+  },
+  {
+   "pair_id": "scene_001001",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001002",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001003",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001004",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001005",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001006",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001007",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001008",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001009",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001010",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001011",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001012",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001013",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001014",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001015",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001016",
+   "gt_count": 14,
+   "predicted_count": 13,
+   "count_error": -1,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001017",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001018",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001019",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001020",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001021",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001022",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001023",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001024",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001025",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9285714285714286,
+    "recall": 0.8666666666666667,
+    "f1": 0.896551724137931
+   }
+  },
+  {
+   "pair_id": "scene_001026",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001027",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001028",
+   "gt_count": 15,
+   "predicted_count": 16,
+   "count_error": 1,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001029",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001030",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 11,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.8461538461538461,
+    "recall": 0.7857142857142857,
+    "f1": 0.8148148148148148
+   }
+  },
+  {
+   "pair_id": "scene_001031",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001032",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001033",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9333333333333333,
+    "recall": 0.875,
+    "f1": 0.9032258064516129
+   }
+  },
+  {
+   "pair_id": "scene_001034",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001035",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001036",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001037",
+   "gt_count": 16,
+   "predicted_count": 14,
+   "count_error": -2,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001038",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 11,
+    "fp": 3,
+    "fn": 5,
+    "precision": 0.7857142857142857,
+    "recall": 0.6875,
+    "f1": 0.7333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001039",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001040",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001041",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001042",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 12,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8571428571428571,
+    "recall": 0.8571428571428571,
+    "f1": 0.8571428571428571
+   }
+  },
+  {
+   "pair_id": "scene_001043",
+   "gt_count": 14,
+   "predicted_count": 13,
+   "count_error": -1,
+   "association": {
+    "tp": 11,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.8461538461538461,
+    "recall": 0.7857142857142857,
+    "f1": 0.8148148148148148
+   }
+  },
+  {
+   "pair_id": "scene_001044",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 10,
+    "fp": 5,
+    "fn": 6,
+    "precision": 0.6666666666666666,
+    "recall": 0.625,
+    "f1": 0.6451612903225806
+   }
+  },
+  {
+   "pair_id": "scene_001045",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001046",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9333333333333333,
+    "recall": 0.875,
+    "f1": 0.9032258064516129
+   }
+  },
+  {
+   "pair_id": "scene_001047",
+   "gt_count": 15,
+   "predicted_count": 14,
+   "count_error": -1,
+   "association": {
+    "tp": 12,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.9230769230769231,
+    "recall": 0.8,
+    "f1": 0.8571428571428571
+   }
+  },
+  {
+   "pair_id": "scene_001048",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001049",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 13,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.9285714285714286,
+    "recall": 0.8125,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001050",
+   "gt_count": 14,
+   "predicted_count": 13,
+   "count_error": -1,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001051",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001052",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9333333333333333,
+    "recall": 0.875,
+    "f1": 0.9032258064516129
+   }
+  },
+  {
+   "pair_id": "scene_001053",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001054",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9333333333333333,
+    "recall": 0.875,
+    "f1": 0.9032258064516129
+   }
+  },
+  {
+   "pair_id": "scene_001055",
+   "gt_count": 15,
+   "predicted_count": 16,
+   "count_error": 1,
+   "association": {
+    "tp": 10,
+    "fp": 3,
+    "fn": 5,
+    "precision": 0.7692307692307693,
+    "recall": 0.6666666666666666,
+    "f1": 0.7142857142857143
+   }
+  },
+  {
+   "pair_id": "scene_001056",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001057",
+   "gt_count": 15,
+   "predicted_count": 14,
+   "count_error": -1,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104
+   }
+  },
+  {
+   "pair_id": "scene_001058",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001059",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001060",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001061",
+   "gt_count": 14,
+   "predicted_count": 13,
+   "count_error": -1,
+   "association": {
+    "tp": 11,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.9166666666666666,
+    "recall": 0.7857142857142857,
+    "f1": 0.8461538461538461
+   }
+  },
+  {
+   "pair_id": "scene_001062",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001063",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001064",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 12,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9230769230769231,
+    "recall": 0.8571428571428571,
+    "f1": 0.8888888888888888
+   }
+  },
+  {
+   "pair_id": "scene_001065",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001066",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001067",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 10,
+    "fp": 5,
+    "fn": 6,
+    "precision": 0.6666666666666666,
+    "recall": 0.625,
+    "f1": 0.6451612903225806
+   }
+  },
+  {
+   "pair_id": "scene_001068",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001069",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001070",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001071",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001072",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001073",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001074",
+   "gt_count": 14,
+   "predicted_count": 15,
+   "count_error": 1,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001075",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001076",
+   "gt_count": 16,
+   "predicted_count": 17,
+   "count_error": 1,
+   "association": {
+    "tp": 15,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9375,
+    "recall": 0.9375,
+    "f1": 0.9375
+   }
+  },
+  {
+   "pair_id": "scene_001077",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001078",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.8666666666666667,
+    "f1": 0.9285714285714286
+   }
+  },
+  {
+   "pair_id": "scene_001079",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.875,
+    "recall": 0.875,
+    "f1": 0.875
+   }
+  },
+  {
+   "pair_id": "scene_001080",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 12,
+    "fp": 2,
+    "fn": 4,
+    "precision": 0.8571428571428571,
+    "recall": 0.75,
+    "f1": 0.8
+   }
+  },
+  {
+   "pair_id": "scene_001081",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104
+   }
+  },
+  {
+   "pair_id": "scene_001082",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104
+   }
+  },
+  {
+   "pair_id": "scene_001083",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.875,
+    "recall": 0.875,
+    "f1": 0.875
+   }
+  },
+  {
+   "pair_id": "scene_001084",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001085",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001086",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001087",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9375,
+    "recall": 0.9375,
+    "f1": 0.9375
+   }
+  },
+  {
+   "pair_id": "scene_001088",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001089",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 11,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.9166666666666666,
+    "recall": 0.7857142857142857,
+    "f1": 0.8461538461538461
+   }
+  },
+  {
+   "pair_id": "scene_001090",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9333333333333333,
+    "recall": 0.9333333333333333,
+    "f1": 0.9333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001091",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001092",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9285714285714286,
+    "recall": 0.8666666666666667,
+    "f1": 0.896551724137931
+   }
+  },
+  {
+   "pair_id": "scene_001093",
+   "gt_count": 15,
+   "predicted_count": 16,
+   "count_error": 1,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9333333333333333,
+    "recall": 0.9333333333333333,
+    "f1": 0.9333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001094",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001095",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001096",
+   "gt_count": 15,
+   "predicted_count": 14,
+   "count_error": -1,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104
+   }
+  },
+  {
+   "pair_id": "scene_001097",
+   "gt_count": 14,
+   "predicted_count": 13,
+   "count_error": -1,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001098",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 11,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.8461538461538461,
+    "recall": 0.7857142857142857,
+    "f1": 0.8148148148148148
+   }
+  },
+  {
+   "pair_id": "scene_001099",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001100",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104
+   }
+  },
+  {
+   "pair_id": "scene_001101",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001102",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001103",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104
+   }
+  },
+  {
+   "pair_id": "scene_001104",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9285714285714286,
+    "recall": 0.9285714285714286,
+    "f1": 0.9285714285714286
+   }
+  },
+  {
+   "pair_id": "scene_001105",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001106",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 8,
+    "fp": 4,
+    "fn": 7,
+    "precision": 0.6666666666666666,
+    "recall": 0.5333333333333333,
+    "f1": 0.5925925925925926
+   }
+  },
+  {
+   "pair_id": "scene_001107",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9285714285714286,
+    "recall": 0.8666666666666667,
+    "f1": 0.896551724137931
+   }
+  },
+  {
+   "pair_id": "scene_001108",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 12,
+    "fp": 2,
+    "fn": 4,
+    "precision": 0.8571428571428571,
+    "recall": 0.75,
+    "f1": 0.8
+   }
+  },
+  {
+   "pair_id": "scene_001109",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001110",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001111",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001112",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9333333333333333,
+    "recall": 0.9333333333333333,
+    "f1": 0.9333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001113",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001114",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.9285714285714286,
+    "recall": 0.8125,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001115",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001116",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001117",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001118",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001119",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001120",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001121",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.8666666666666667,
+    "recall": 0.8125,
+    "f1": 0.8387096774193549
+   }
+  },
+  {
+   "pair_id": "scene_001122",
+   "gt_count": 15,
+   "predicted_count": 16,
+   "count_error": 1,
+   "association": {
+    "tp": 12,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.8571428571428571,
+    "recall": 0.8,
+    "f1": 0.8275862068965517
+   }
+  },
+  {
+   "pair_id": "scene_001123",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001124",
+   "gt_count": 15,
+   "predicted_count": 16,
+   "count_error": 1,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9333333333333333,
+    "recall": 0.9333333333333333,
+    "f1": 0.9333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001125",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001126",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001127",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.8666666666666667,
+    "recall": 0.8125,
+    "f1": 0.8387096774193549
+   }
+  },
+  {
+   "pair_id": "scene_001128",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 12,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.9230769230769231,
+    "recall": 0.8,
+    "f1": 0.8571428571428571
+   }
+  },
+  {
+   "pair_id": "scene_001129",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001130",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001131",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001132",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 11,
+    "fp": 3,
+    "fn": 4,
+    "precision": 0.7857142857142857,
+    "recall": 0.7333333333333333,
+    "f1": 0.7586206896551724
+   }
+  },
+  {
+   "pair_id": "scene_001133",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9375,
+    "recall": 0.9375,
+    "f1": 0.9375
+   }
+  },
+  {
+   "pair_id": "scene_001134",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001135",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 11,
+    "fp": 3,
+    "fn": 5,
+    "precision": 0.7857142857142857,
+    "recall": 0.6875,
+    "f1": 0.7333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001136",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 8,
+    "fp": 5,
+    "fn": 8,
+    "precision": 0.6153846153846154,
+    "recall": 0.5,
+    "f1": 0.5517241379310345
+   }
+  },
+  {
+   "pair_id": "scene_001137",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001138",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001139",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.8666666666666667,
+    "recall": 0.8125,
+    "f1": 0.8387096774193549
+   }
+  },
+  {
+   "pair_id": "scene_001140",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001141",
+   "gt_count": 16,
+   "predicted_count": 17,
+   "count_error": 1,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9333333333333333,
+    "recall": 0.875,
+    "f1": 0.9032258064516129
+   }
+  },
+  {
+   "pair_id": "scene_001142",
+   "gt_count": 15,
+   "predicted_count": 14,
+   "count_error": -1,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104
+   }
+  },
+  {
+   "pair_id": "scene_001143",
+   "gt_count": 15,
+   "predicted_count": 14,
+   "count_error": -1,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104
+   }
+  },
+  {
+   "pair_id": "scene_001144",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001145",
+   "gt_count": 15,
+   "predicted_count": 16,
+   "count_error": 1,
+   "association": {
+    "tp": 11,
+    "fp": 3,
+    "fn": 4,
+    "precision": 0.7857142857142857,
+    "recall": 0.7333333333333333,
+    "f1": 0.7586206896551724
+   }
+  },
+  {
+   "pair_id": "scene_001146",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001147",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001148",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001149",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001150",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001151",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001152",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001153",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001154",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9333333333333333,
+    "recall": 0.875,
+    "f1": 0.9032258064516129
+   }
+  },
+  {
+   "pair_id": "scene_001155",
+   "gt_count": 14,
+   "predicted_count": 13,
+   "count_error": -1,
+   "association": {
+    "tp": 11,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.8461538461538461,
+    "recall": 0.7857142857142857,
+    "f1": 0.8148148148148148
+   }
+  },
+  {
+   "pair_id": "scene_001156",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001157",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001158",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.8571428571428571,
+    "f1": 0.9230769230769231
+   }
+  },
+  {
+   "pair_id": "scene_001159",
+   "gt_count": 14,
+   "predicted_count": 13,
+   "count_error": -1,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001160",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 12,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8571428571428571,
+    "recall": 0.8571428571428571,
+    "f1": 0.8571428571428571
+   }
+  },
+  {
+   "pair_id": "scene_001161",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 11,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.9166666666666666,
+    "recall": 0.7857142857142857,
+    "f1": 0.8461538461538461
+   }
+  },
+  {
+   "pair_id": "scene_001162",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001163",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001164",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.8125,
+    "f1": 0.896551724137931
+   }
+  },
+  {
+   "pair_id": "scene_001165",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001166",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001167",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001168",
+   "gt_count": 16,
+   "predicted_count": 15,
+   "count_error": -1,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001169",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001170",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001171",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001172",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001173",
+   "gt_count": 15,
+   "predicted_count": 16,
+   "count_error": 1,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001174",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001175",
+   "gt_count": 14,
+   "predicted_count": 13,
+   "count_error": -1,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001176",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001177",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001178",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667
+   }
+  },
+  {
+   "pair_id": "scene_001179",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001180",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001181",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001182",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 8,
+    "fp": 6,
+    "fn": 8,
+    "precision": 0.5714285714285714,
+    "recall": 0.5,
+    "f1": 0.5333333333333333
+   }
+  },
+  {
+   "pair_id": "scene_001183",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001184",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001185",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104
+   }
+  },
+  {
+   "pair_id": "scene_001186",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001187",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001188",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 12,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9230769230769231,
+    "recall": 0.8571428571428571,
+    "f1": 0.8888888888888888
+   }
+  },
+  {
+   "pair_id": "scene_001189",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001190",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "f1": 0.967741935483871
+   }
+  },
+  {
+   "pair_id": "scene_001191",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629
+   }
+  },
+  {
+   "pair_id": "scene_001192",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001193",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.875,
+    "recall": 0.875,
+    "f1": 0.875
+   }
+  },
+  {
+   "pair_id": "scene_001194",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001195",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001196",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001197",
+   "gt_count": 15,
+   "predicted_count": 15,
+   "count_error": 0,
+   "association": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001198",
+   "gt_count": 14,
+   "predicted_count": 14,
+   "count_error": 0,
+   "association": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  {
+   "pair_id": "scene_001199",
+   "gt_count": 16,
+   "predicted_count": 16,
+   "count_error": 0,
+   "association": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  }
+ ]
+}
