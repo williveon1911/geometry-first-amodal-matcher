@@ -258,6 +258,9 @@ Missed detections now dominate remaining association errors. Dense clusters with
 | `outputs/v2/best/` | Final predictions + metrics |
 | `outputs/v2/experiments.csv` | Ablation log |
 | `outputs/geometry/`, `outputs/graph/`, … | Intermediate matcher variants |
+<img width="2660" height="1870" alt="page_01" src="https://github.com/user-attachments/assets/0e707f9f-fe44-41d8-bca4-1609303a8fda" />
+<img width="2520" height="1100" alt="scene_001200" src="https://github.com/user-attachments/assets/1c5a3150-570c-450c-803a-5d0ed4e00809" />
+
 
 ## Citation / course
 
